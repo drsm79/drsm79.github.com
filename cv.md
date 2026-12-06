@@ -81,8 +81,7 @@ Range of roles in small, rapidly growing start up:
 - Convened the worldwide Data & Workflow Management group (~50 engineers and researchers across the UK, US, France, Italy, Spain, and Switzerland).
 - Accountable for mission-critical processing, global data transfer, and bookkeeping for CMS experiment data at CERN (~10 PB/year).
 - Built prototype of the global data management system (PhEDEx) managing multi-petabyte datasets across 100+ laboratories worldwide.
-- Tested high-throughput storage software for the UK "Tier-1" Rutherford Appleton Laboratory and ran performance evaluations across the UK academic network backbone.
-- Procured, deployed, and administered department data center hardware.
+- Co-lead on 3 year STFC project "Applying The Grid: Landslide Modeling for Risk Reduction in Developing Countries" - taking our computing technology & reapplying to new domain & industrial partnership.
 - Organized invite-only "Bristol Big Data Days" bringing together researchers and leaders from industry and government (HP Labs, GCHQ, etc.).
 
 ## Education
@@ -94,6 +93,8 @@ Range of roles in small, rapidly growing start up:
 **PhD in Particle Physics & Distributed Computing**
 - Thesis: *“Invisible Decays of the Higgs Boson at the Compact Muon Solenoid Detector”*
 - Funded through e-Science PPARC grant; prototype developer for the CMS global data grid.
+- Tested high-throughput storage software for the UK "Tier-1" Rutherford Appleton Laboratory and ran performance evaluations across the UK academic network backbone.
+- Procured, deployed, and administered department data center hardware.
 
 ### Reading University
 
